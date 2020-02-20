@@ -2,10 +2,11 @@ WordPress comes with a [number of built-in Javascript libraries](https://develop
 
 ```
 function local_scripts() {
-	wp_enqueue_script( 'vassar-navigation', get_template_directory_uri() . '/js/navigation.js', array(), '20151215', true );
-	wp_enqueue_script( 'vassar-skip-link-focus-fix', get_template_directory_uri() . '/js/skip-link-focus-fix.js', array(), '20151215', true );
-	wp_enqueue_style( 'flickity-style' );
+	wp_enqueue_style( 'jquery-masonry' );
 }
 ```
 
-The vassar-parent theme comes with 
+The vassar-parent theme adds a few more to that.
+
+* flickity (if you enqueue this, you also need to include the following: `wp_enqueue_style( 'flickity-style' );`
+* waypoints
