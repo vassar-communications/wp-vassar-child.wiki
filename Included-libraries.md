@@ -11,3 +11,12 @@ The vassar-parent theme adds a few more to that.
 * flickity (if you enqueue this, you also need to include the following: `wp_enqueue_style( 'flickity-style' );`
 * waypoints
 * pivot
+* wordify
+
+
+
+## Wordify
+
+Wordify is a simple jQuery plugin that wraps each word of a particular element in `span` tags.
+
+Usage: `$('.site-title').wordify();`
