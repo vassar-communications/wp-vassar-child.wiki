@@ -2,4 +2,5 @@
 
 ## Post-specific
 
-* $setting
+* `POST__SHOW_CATEGORIES` - _boolean_. Shows or hides categories.
+* `POST__SHOW_TAGS` - _boolean_. Shows or hides tags.
