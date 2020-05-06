@@ -1,4 +1,5 @@
-* SITE__CUSTOM_HEADER_HOME - _string_. Replaces the site title on the homepage with custom markup.
+* `SITE__CUSTOM_HEADER_HOME` - _string_. Replaces the site title on the homepage with custom markup.
+* `SITE__ALLOW_COMMENTS` - _boolean_. Shuts off all comments on the site, even if comments haven't been specifically switched off on individual posts.
 
 ## Post-specific
 * `POST__SHOW_MOD_DATE` - _boolean_. Shows or hides the post's modification date.
