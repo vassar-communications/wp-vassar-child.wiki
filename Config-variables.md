@@ -15,3 +15,4 @@
 * `POST__DATE__LABEL` - _string_. Label for the post date meta.
 * `POST__THUMB_URL_INLINE` - _boolean_. If true, inserts the URL for the post's featured image as a data attribute in the post's `article` tag. This can be useful if you want to use the featured image as a CSS background or grab it with JS.
 * `POST__HIDE_FEATURED_IMG` - _boolean_. Hides the post's featured image. You might use this if you're displaying the featured image some other way, like a CSS background image or something.
+* `POST__THUMB_URL_CSSVAR` - _boolean_. Sets up a CSS variable, `--article-featured-img`, scoped to the ID of a specific blogpost.
