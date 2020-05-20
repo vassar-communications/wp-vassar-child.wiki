@@ -4,6 +4,8 @@
 
 ## Blog-specific
 * `BLOG__USE_MINIPOST` - _boolean_. If true, applies a class of `minimal-post-on-frontpage` to the home, archive, or search result pages. (History: On Offices, the blog feature is being used for announcements. Since it's a list of announcements, we want a more compact layout for each post similar to the standard Vassar news page.)
+* `BLOG__POST_FORMATS` - _array_. Defines a list of post formats (`array( 'image', 'quote', 'audio', 'video' )`). This **must** be a PHP array declaration; it can't just be a list. Currently, wp-parent has templates for the four listed above, stored in the /template-parts/ directory. The markup for each is identical to a regular blogpost, with any design variations hopefully achievable via CSS.
+
 
 ## Post-specific
 * `POST__SHOW_MOD_DATE` - _boolean_. Shows or hides the post's modification date.
