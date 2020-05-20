@@ -1,3 +1,7 @@
+The following is a list of configuration variables recognized and employed by the wp-vassar-parent theme.
+
+Note that these would go in the _config.php file stored in the **child** theme. The idea is that you should never have anything site-specific in wp-vassar-parent; you should be able to swap in a newer version of the parent theme without losing any configuration specific to a particular project.
+
 ## Sitewide
 * `SITE__CUSTOM_HEADER_HOME` - _string_. Replaces the site title on the homepage with custom markup.
 * `SITE__ALLOW_COMMENTS` - _boolean_. Shuts off all comments on the site, even if comments haven't been specifically switched off on individual posts.
