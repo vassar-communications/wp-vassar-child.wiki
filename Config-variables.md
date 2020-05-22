@@ -23,3 +23,5 @@ Note that these would go in the _config.php file stored in the **child** theme. 
 * `POST__HIDE_FEATURED_IMG` - _boolean_. Hides the post's featured image. You might use this if you're displaying the featured image some other way, like a CSS background image or something.
 * `POST__THUMB_URL_CSSVAR` - _boolean_. Sets up a CSS variable, `--article-featured-img`, scoped to the ID of a specific blogpost.
 * `POST__EXCERPT_LENGTH` - _integer_. Sets the number of words (*not* characters) that can appear in a post excerpt.
+* `POST__SHOW_READMORE_AFTER_EXCERPT` - _boolean_. Displays a "Read more" link after a post where the excerpt is shown instead of the full post. (Does not apply to posts with a "more" boundary in the post itself.)
+* `POST__READMORE_AFTER_EXCERPT_TEXT` - _string_. Alternate text to use instead of "Read more".
