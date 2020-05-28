@@ -5,6 +5,7 @@ Note that these would go in the _config.php file stored in the **child** theme. 
 ## Sitewide
 * `SITE__CUSTOM_HEADER_HOME` - _string_. Replaces the site title on the homepage with custom markup.
 * `SITE__ALLOW_COMMENTS` - _boolean_. Shuts off all comments on the site, even if comments haven't been specifically switched off on individual posts.
+* `SITE__NO_NAV` - _boolean_. Removes nav markup entirely from the template.
 
 ## Blog-specific
 * `BLOG__USE_MINIPOST` - _boolean_. If true, applies a class of `minimal-post-on-frontpage` to the home, archive, or search result pages. (History: On Offices, the blog feature is being used for announcements. Since it's a list of announcements, we want a more compact layout for each post similar to the standard Vassar news page.)
