@@ -8,6 +8,7 @@ Note that these would go in the _config.php file stored in the **child** theme. 
 * `SITE__NO_NAV` - _boolean_. Removes nav markup entirely from the template.
 * `SITE__HEADERIMG_WIDTH` - _integer_. If a header image is specified in the child theme's customize panel, this sets the ideal width for that image.
 * `SITE__HEADERIMG_HEIGHT` - _integer_. If a header image is specified in the child theme's customize panel, this sets the ideal height for that image.
+* `SITE__REDIRECT_ARCHIVES_TO_HOME` - _boolean_. If true, all archives redirect to the homepage.
 
 ## Blog-specific
 * `BLOG__USE_MINIPOST` - _boolean_. If true, applies a class of `minimal-post-on-frontpage` to the home, archive, or search result pages. (History: On Offices, the blog feature is being used for announcements. Since it's a list of announcements, we want a more compact layout for each post similar to the standard Vassar news page.)
