@@ -15,6 +15,7 @@ Note that these would go in the _config.php file stored in the **child** theme. 
 * `BLOG__POST_FORMATS` - _array_. Defines a list of post formats (`array( 'image', 'quote', 'audio', 'video' )`). This **must** be a PHP array declaration; it can't just be a list. Currently, wp-parent has templates for the four listed above, stored in the /template-parts/ directory. The markup for each is identical to a regular blogpost, with any design variations hopefully achievable via CSS. If you absolutely have to have custom markup, however, you can set up an override in your child theme; create a folder named "template-parts", and add a file named `format-XXXX`, where `XXXX` is one of the four items above.
 * `BLOG__PREVNEXT_REVERSE_ORDER` - _boolean_. Reverses the previous/next post navigation. If true, items that are previous will be listed as "next", and vice versa. Added this after Daria noticed that the order on Front Lines didn't match Stories.
 * `BLOG__READMORE_TEXT` - _string_. Customizes the "Read more" text for truncated posts. Defaults to "Read more" if not specified.
+* `BLOG__SOMETHING_ELSE_FOR_HP_PAGINATION` - _string_. If you're on the homepage, and there are enough posts to display pagination, the link will say "Older posts" by default. You might want that to say "More posts"; use this variable.
 
 
 ## Post-specific
