@@ -1,3 +1,5 @@
+<?php
+
 The following is a list of configuration variables recognized and employed by the wp-vassar-parent theme.
 
 Note that these would go in the _config.php file stored in the **child** theme. The idea is that you should never have anything site-specific in wp-vassar-parent; you should be able to swap in a newer version of the parent theme without losing any configuration specific to a particular project.
@@ -20,6 +22,7 @@ Note that these would go in the _config.php file stored in the **child** theme. 
 
 ## Post-specific
 * `POST__SHOW_MOD_DATE` - _boolean_. Shows or hides the post's modification date.
+* `POST__SHOW_SUMMARY` - _boolean_. If true, the post will display the excerpt, not the full post, when on the home or archive pages.
 * `POST__SHOW_AUTHOR` - _boolean_. Shows or hides the post's author.
 * `POST__SHOW_CATEGORIES` - _boolean_. Shows or hides categories.
 * `POST__SHOW_TAGS` - _boolean_. Shows or hides tags.
