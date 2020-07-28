@@ -1,5 +1,3 @@
-<?php
-
 The following is a list of configuration variables recognized and employed by the wp-vassar-parent theme.
 
 Note that these would go in the _config.php file stored in the **child** theme. The idea is that you should never have anything site-specific in wp-vassar-parent; you should be able to swap in a newer version of the parent theme without losing any configuration specific to a particular project.
