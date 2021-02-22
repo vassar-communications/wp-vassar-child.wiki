@@ -7,6 +7,7 @@ Note that these would go in the _config.php file stored in the **child** theme. 
 * `SITE__HIDE_TAGLINE` - _boolean_. Hides the site tagline if true.
 * `SITE__ALLOW_COMMENTS` - _boolean_. Shuts off all comments on the site, even if comments haven't been specifically switched off on individual posts.
 * `SITE__NO_NAV` - _boolean_. Removes nav markup entirely from the template.
+* `SITE__TYPEKIT_ID` - _string_. The ID for an Adobe Fonts kit. It should look something like `afi7ukw`. Calling it "Typekit" for the same reason that everybody on campus still refers to Gordon Commons as "ACDC". 
 * `SITE__HEADERIMG_WIDTH` - _integer_. If a header image is specified in the child theme's customize panel, this sets the ideal width for that image.
 * `SITE__HEADERIMG_HEIGHT` - _integer_. If a header image is specified in the child theme's customize panel, this sets the ideal height for that image.
 * `SITE__REDIRECT_ARCHIVES_TO_HOME` - _boolean_. If true, all archives redirect to the homepage.
