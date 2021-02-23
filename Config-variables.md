@@ -27,6 +27,8 @@ Note that these would go in the _config.php file stored in the **child** theme. 
 * `POST__SHOW_AUTHOR` - _boolean_. Shows or hides the post's author.
 * `POST__SHOW_CATEGORIES` - _boolean_. Shows or hides categories.
 * `POST__SHOW_TAGS` - _boolean_. Shows or hides tags.
+* `POST__CAT_DELIMITER` - _string_. Typically a single character that should be used instead of a comma when delimiting a list of post categories. If unspecified, a comma will be used. Can also be set to blank.
+* `POST__TAG_DELIMITER` - _string_. Typically a single character that should be used instead of a comma when delimiting a list of post tags. If unspecified, a comma will be used. Can also be set to blank.
 * `POST__CATEGORIES__LABEL` - _string_. Label for the categories meta.
 * `POST__TAGS__LABEL` - _string_. Label for the tags meta.
 * `POST__DATE__LABEL` - _string_. Label for the post date meta.
